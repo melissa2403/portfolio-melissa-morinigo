@@ -2,13 +2,15 @@
 
 Portfolio web desarrollado para el desafío de Fundación Pescar.
 
-## Secciones
-- Perfil con tarjeta `perfil.cfg` y navegación por anclas
-- Stack técnico (Python, SQL, JavaScript, HTML/CSS, C#, Excel, Power BI, Git/GitHub)
-- Proyectos (Cancha Libre y Reportes e Indicadores)
-- Experiencia (docencia en UNAB y gestión de cobranzas)
-- Contacto directo
+## Mejoras aplicadas en esta entrega
+- Rediseño oscuro con acentos turquesa y tarjeta `perfil.cfg` con encuadre ajustado
+- Aclaración de título (Técnica en Programación, UNAB) y cursada actual (Estudiante de Lic. en Ciencias de Datos)
+- Favicon `MMM` en SVG y contacto completo (`mailto:`, LinkedIn y GitHub)
+- Enlace directo al motor de **Cancha Libre** (`cancha-libre-motor`)
 
 ## Enlaces
+- Web publicada: https://melissa2403.github.io/portfolio-melissa-morinigo/
 - GitHub: https://github.com/melissa2403
-- LinkedIn: https://linkedin.com/in/melissa-maite-morinigo-9172a6294
+- Cancha Libre: https://github.com/melissa2403/cancha-libre-motor
+- LinkedIn: https://www.linkedin.com/in/melissa-maite-morinigo-9172a6294
+- Correo: melissaamaitee@gmail.com
