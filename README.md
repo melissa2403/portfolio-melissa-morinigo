@@ -1,14 +1,14 @@
-# Portfolio — Melissa Morinigo (Preentrega)
+# Portfolio — Melissa Morinigo
 
-Esqueleto base HTML/CSS e idea de secciones para la preentrega de Fundación Pescar.
+Portfolio web desarrollado para el desafío de Fundación Pescar.
 
-## Idea de secciones
-- Inicio y enlaces (GitHub, LinkedIn)
-- Sobre mí (borrador)
-- Proyectos: [Cancha Libre](https://github.com/melissa2403/cancha-libre-motor) + idea de Reportes e Indicadores
-- Contacto
+## Secciones
+- Perfil con tarjeta `perfil.cfg` y navegación por anclas
+- Stack técnico (Python, SQL, JavaScript, HTML/CSS, C#, Excel, Power BI, Git/GitHub)
+- Proyectos (Cancha Libre y Reportes e Indicadores)
+- Experiencia (docencia en UNAB y gestión de cobranzas)
+- Contacto directo
 
-## Pendiente para entrega final (4 de enero)
-- Sumar correo de contacto (`mailto:`)
-- Completar capturas/demos
-- Publicar con GitHub Pages y revisar en celular y PC
+## Enlaces
+- GitHub: https://github.com/melissa2403
+- LinkedIn: https://linkedin.com/in/melissa-maite-morinigo-9172a6294
